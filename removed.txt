@@ -86,3 +86,23 @@ ml-e27ac2a61b46  # 2026-11-28 preço subiu de 2899.90 para 3199.00
 ml-3851f9303ef3  # 2026-11-28 preço subiu de 653.13 para 753.82
 ml-f990f8025b6c  # 2026-11-28 preço subiu de 79.90 para 103.90
 ml-897348a95a29  # 2026-11-28 preço subiu de 197.69 para 279.90
+ml-f2c015d235e1  # 2026-11-29 preço subiu de 130.41 para 199.47
+ml-d49fca5d476d  # 2026-11-29 preço subiu de 700.35 para 737.99
+ml-b0b9d120cbb8  # 2026-11-29 preço subiu de 74.95 para 89.99
+ml-f4b3f3093001  # 2026-11-29 preço subiu de 34.32 para 65.11
+ml-c66e678cc8bf  # 2026-11-29 link de afiliado leva a perfil vazio
+ml-4b51477543d1  # 2026-11-29 preço subiu de 147.19 para 165.51
+ml-f84f68aeb8cb  # 2026-11-29 preço subiu de 59.90 para 69.90
+ml-26a603c3a120  # 2026-11-29 preço subiu de 191.52 para 339.90
+ml-c919bd8f91a1  # 2026-11-29 preço subiu de 35.70 para 41.00
+ml-68157702c24e  # 2026-11-29 preço subiu de 119.99 para 139.99
+ml-dbb363f029f2  # 2026-11-29 preço subiu de 471.99 para 626.52
+ml-42499dc79eae  # 2026-11-29 preço subiu de 2998.80 para 3165.00
+ml-ce0a17d68f0d  # 2026-11-29 preço subiu de 82.99 para 94.99
+ml-ec50b08e790b  # 2026-11-29 preço subiu de 1181.28 para 1359.00
+ml-168357f7e154  # 2026-11-29 preço subiu de 84.99 para 119.99
+ml-8fe138341efb  # 2026-11-29 preço subiu de 2419.00 para 2699.00
+ml-f6d52f41f122  # 2026-11-29 preço subiu de 160.11 para 181.95
+ml-374614648ef6  # 2026-11-29 preço subiu de 117.04 para 190.73
+ml-cef49390b080  # 2026-11-29 preço subiu de 1249.00 para 1599.00
+ml-2f8f1c35bab9  # 2026-11-29 preço subiu de 1489.47 para 1614.00
