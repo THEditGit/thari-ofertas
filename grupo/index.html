@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Entrar no grupo Thari Ofertas no Telegram</title>
+<meta name="description" content="Ofertas e cupons da Shopee e Mercado Livre todo dia no Telegram, separados por nicho. Grupo grátis.">
+<link rel="icon" href="/logo-96.png">
+<!-- Meta Pixel: Pixel Thari Ofertas -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','990704553857639');fbq('track','PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=990704553857639&ev=PageView&noscript=1" alt=""></noscript>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#141826;color:#fff}
+.wrap{max-width:560px;margin:auto;padding:28px 20px 40px;text-align:center}
+img.logo{width:84px;height:84px;border-radius:20px}
+h1{font-size:27px;line-height:1.2;margin:16px 0 8px}
+h2{font-size:20px;margin:28px 0 12px}
+p.sub{color:#c9cede;font-size:17px;margin:0 0 22px}
+a.btn{display:block;background:#2aabee;color:#fff;text-decoration:none;font-weight:700;font-size:20px;padding:18px;border-radius:40px;margin:14px 0}
+ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:0}
+li{background:#232a3d;border-radius:20px;padding:8px 14px;font-size:15px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;text-align:left}
+.card{background:#fff;color:#141826;border-radius:14px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column}
+.card img{width:100%;aspect-ratio:1/1;object-fit:cover;background:#eee}
+.card .t{font-size:13px;line-height:1.3;padding:8px 8px 0;height:42px;overflow:hidden}
+.card .p{padding:6px 8px 10px;font-weight:700;font-size:16px}
+.card .d{background:#ff5722;color:#fff;border-radius:8px;padding:2px 6px;font-size:12px;margin-left:4px}
+.steps{text-align:left;background:#1c2233;border-radius:18px;padding:16px 20px;margin:22px 0;line-height:1.6}
+small{color:#8e94a8;display:block;margin-top:24px;line-height:1.5}
+small a{color:#8e94a8}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <img class="logo" src="/logo-96.png" alt="Thari Ofertas">
+  <h1>Ofertas da Shopee e Mercado Livre todo dia no seu Telegram</h1>
+  <p class="sub">Grupo grátis, separado por nicho. Você sai quando quiser.</p>
+  <a class="btn js-grupo" href="https://t.me/ThariOfertas">Entrar no grupo do Telegram</a>
+
+  <div id="ofertas-box" hidden>
+    <h2>Algumas ofertas que saíram no grupo</h2>
+    <div class="grid" id="ofertas"></div>
+    <small style="margin-top:8px">Preços vistos na data da postagem. Podem mudar na loja.</small>
+  </div>
+
+  <h2>Nichos do grupo</h2>
+  <ul>
+    <li>📱 Eletrônicos</li><li>🏠 Casa</li><li>🔌 Eletrodomésticos</li><li>🔧 Ferramentas</li>
+    <li>💄 Beleza</li><li>👗 Moda</li><li>💻 Informática</li><li>🎮 Games</li>
+    <li>🍼 Bebês</li><li>🏋️ Esportes</li><li>🚗 Automotivo</li><li>🧽 Utilidades</li>
+  </ul>
+
+  <div class="steps">
+    <b>Como funciona</b><br>
+    1. A gente garimpa promoções e cupons todo dia.<br>
+    2. A oferta chega no seu Telegram assim que sai.<br>
+    3. Você compra direto na loja. A gente não pede seus dados.
+  </div>
+
+  <a class="btn js-grupo" href="https://t.me/ThariOfertas">Quero receber as ofertas</a>
+
+  <small>Preços e disponibilidade podem mudar nas lojas. Alguns links são de afiliado: podemos ganhar comissão sem custo extra para você.<br>
+  <a href="/privacidade/">Política de Privacidade</a> · <a href="/">Ver ofertas do dia</a></small>
+</div>
+<script>
+// Links de convite por anúncio. Enquanto não existirem, todos usam o link principal.
+var PRINCIPAL = 'https://t.me/ThariOfertas';
+var LINKS = { a: PRINCIPAL, b: PRINCIPAL, c: PRINCIPAL, d: PRINCIPAL };
+var v = (new URLSearchParams(location.search).get('v') || '').toLowerCase();
+var destino = LINKS[v] || PRINCIPAL;
+
+function ligar(a) {
+  a.href = destino;
+  a.addEventListener('click', function () {
+    if (window.fbq) {
+      fbq('track', 'Lead', { content_name: 'grupo_telegram', origem: v || 'direto' });
+      fbq('trackCustom', 'EntrarGrupo', { origem: v || 'direto' });
+    }
+  });
+}
+document.querySelectorAll('.js-grupo').forEach(ligar);
+
+function esc(s) { return String(s).replace(/[&<>"']/g, function (c) { return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+
+fetch('/products.json', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (j) {
+  var lista = (j.produtos || []).filter(function (p) { return p.imagem && p.preco && p.desconto; })
+    .sort(function (a, b) { return (b.data || 0) - (a.data || 0); }).slice(0, 6);
+  if (!lista.length) return;
+  var html = lista.map(function (p) {
+    var preco = 'R$ ' + Number(p.preco).toFixed(2).replace('.', ',');
+    return '<a class="card js-grupo" href="' + PRINCIPAL + '">' +
+      '<img loading="lazy" src="' + esc(p.imagem) + '" alt="">' +
+      '<div class="t">' + esc(p.titulo) + '</div>' +
+      '<div class="p">' + preco + '<span class="d">-' + Number(p.desconto) + '%</span></div></a>';
+  }).join('');
+  document.getElementById('ofertas').innerHTML = html;
+  document.querySelectorAll('#ofertas .js-grupo').forEach(ligar);
+  document.getElementById('ofertas-box').hidden = false;
+}).catch(function () {});
+</script>
+</body>
+</html>
