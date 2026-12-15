@@ -106,3 +106,75 @@ ml-f6d52f41f122  # 2026-11-29 preço subiu de 160.11 para 181.95
 ml-374614648ef6  # 2026-11-29 preço subiu de 117.04 para 190.73
 ml-cef49390b080  # 2026-11-29 preço subiu de 1249.00 para 1599.00
 ml-2f8f1c35bab9  # 2026-11-29 preço subiu de 1489.47 para 1614.00
+ml-7c97eb41c9e1  # 2026-12-15 preço subiu de 110.00 para 199.99
+ml-bc0bd9342f90  # 2026-12-15 preço subiu de 19.99 para 23.99
+ml-741bfc2722ef  # 2026-12-15 preço subiu de 310.52 para 379.90
+ml-69f3fad1dbb7  # 2026-12-15 preço subiu de 34.90 para 39.90
+ml-769963b4b956  # 2026-12-15 preço subiu de 69.90 para 86.39
+ml-2ff3bb7e5ae8  # 2026-12-15 saiu da Shopee
+ml-5205146b6988  # 2026-12-15 preço subiu de 74.90 para 79.90
+ml-84d157e1147e  # 2026-12-15 preço subiu de 49.90 para 52.90
+ml-9a6511c58f5e  # 2026-12-15 preço subiu de 36.90 para 38.99
+ml-d248b566bfb9  # 2026-12-15 preço subiu de 17.90 para 21.90
+ml-1273db658e6d  # 2026-12-15 preço subiu de 18.85 para 19.98
+ml-fd035961d802  # 2026-12-15 preço subiu de 145.76 para 159.99
+ml-9a68d87b328c  # 2026-12-15 preço subiu de 441.90 para 489.90
+ml-0751a26010f8  # 2026-12-15 preço subiu de 32.90 para 39.90
+ml-8ab6657c480c  # 2026-12-15 preço subiu de 437.88 para 539.99
+ml-cc5c0dedaa19  # 2026-12-15 preço subiu de 151.43 para 163.08
+ml-d704f8e7ede8  # 2026-12-15 preço subiu de 409.90 para 449.90
+ml-3fefc49c6fe3  # 2026-12-15 preço subiu de 319.90 para 349.90
+ml-810d3dc9cd0d  # 2026-12-15 preço subiu de 27.97 para 29.97
+ml-08ae1611b1d6  # 2026-12-15 preço subiu de 32.50 para 34.99
+ml-22c6ce341623  # 2026-12-15 preço subiu de 19.90 para 21.77
+ml-3404b688f423  # 2026-12-15 saiu da Shopee
+ml-4f71da1a8f87  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-d3007fe4b9b3  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-686667fa2b3e  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-001687b26865  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-ce45839fcdd2  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-96eab8c0903f  # 2026-12-15 preço subiu de 299.90 para 449.90
+ml-22648a283f9f  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-309b90ff7083  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-9c48fd761549  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-1265c7686492  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-90a27eed8a21  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-acb4fad2cf50  # 2026-12-15 saiu da Shopee
+ml-6c215d0dbe89  # 2026-12-15 preço subiu de 35.90 para 85.90
+ml-fe2895b3445a  # 2026-12-15 preço subiu de 62.90 para 78.90
+ml-2edc48573118  # 2026-12-15 preço subiu de 69.90 para 79.90
+ml-d4aa4e2b9126  # 2026-12-15 preço subiu de 28.90 para 32.90
+ml-43ab5f19e060  # 2026-12-15 preço subiu de 75.99 para 89.99
+ml-0533299cd504  # 2026-12-15 preço subiu de 29.99 para 32.99
+ml-e1ebe0b05eb3  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-ded5ed7d1576  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-470e2de0566b  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-6c891ffef08f  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-af21e83b847d  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-4a1fad95d8b0  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-60d4c0ad50d0  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-48f4853977d1  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-1e3231dd11dd  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-f9eebe419231  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-07a1b74ddf48  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-f88738481ee8  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-37537d353466  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-7ccd1aec5dcf  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-1085310cef2a  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-f9a5fa5e9f36  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-b8ec90b39ecd  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-885d134c7524  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-9012fce5cf9e  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-4a9d8ac9651a  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-5a644d41b65b  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-535f3eaa4888  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-01cf9126f84a  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-01c40459ecf9  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-1c80bb9c09e9  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-efcc9c20130a  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-a34e9e5c27ef  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-66e905fc4c45  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-b740fa0f7f74  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-3f58caddc2de  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-64de0db1d4f3  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-f58a181f7ea0  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
