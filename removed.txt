@@ -178,3 +178,11 @@ ml-b740fa0f7f74  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido 
 ml-3f58caddc2de  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
 ml-64de0db1d4f3  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
 ml-f58a181f7ea0  # 2026-12-15 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-5562497e0dbb  # 2026-12-16 preço subiu de 20.82 para 24.99
+ml-68a41dce12f5  # 2026-12-16 preço subiu de 20.99 para 22.99
+ml-2f36c55a6939  # 2026-12-16 preço subiu de 19.99 para 21.90
+ml-5a647c2c8c5d  # 2026-12-16 preço subiu de 14.87 para 29.00
+ml-c2b58097c3ab  # 2026-12-16 preço subiu de 22.90 para 24.99
+ml-795248a7285b  # 2026-12-16 preço subiu de 21.89 para 24.99
+ml-765cd626c6fb  # 2026-12-16 preço subiu de 119.90 para 200.00
+ml-700ddb20a2fa  # 2026-12-16 preço subiu de 22.99 para 24.99
