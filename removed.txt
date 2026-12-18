@@ -188,3 +188,14 @@ ml-765cd626c6fb  # 2026-12-16 preço subiu de 119.90 para 200.00
 ml-700ddb20a2fa  # 2026-12-16 preço subiu de 22.99 para 24.99
 ml-db0917e37252  # 2026-12-17 saiu da Shopee
 ml-5ff8afa132fb  # 2026-12-17 preço subiu de 19.30 para 22.99
+ml-57eb35c29088  # 2026-12-18 preço subiu de 28.99 para 30.99
+ml-d0ce629182a7  # 2026-12-18 preço subiu de 36.99 para 41.00
+ml-82eed380a003  # 2026-12-18 preço subiu de 73.32 para 99.98
+ml-dc223c8bf39e  # 2026-12-18 saiu da Shopee
+ml-46e1421f72c5  # 2026-12-18 preço subiu de 63.90 para 74.93
+ml-1795192b8483  # 2026-12-18 preço subiu de 47.90 para 50.90
+ml-960a5375c6cb  # 2026-12-18 preço subiu de 73.32 para 99.98
+ml-f0b89c54066e  # 2026-12-18 preço subiu de 18.99 para 99.00
+ml-171545adba45  # 2026-12-18 preço subiu de 29.90 para 59.90
+ml-789ad04ba78e  # 2026-12-18 preço subiu de 49.90 para 69.90
+ml-714a33e37931  # 2026-12-18 preço subiu de 28.99 para 30.99
