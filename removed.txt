@@ -207,3 +207,10 @@ ml-9408f0b7e192  # 2026-12-19 preço subiu de 31.90 para 39.90
 ml-6502c052d82e  # 2026-12-19 preço subiu de 32.90 para 69.90
 ml-bfec1331cf91  # 2026-12-19 preço subiu de 103.73 para 111.90
 ml-2e800107b412  # 2026-12-19 preço subiu de 148.90 para 249.99
+ml-09ed16ec4dc4  # 2026-12-21 preço subiu de 139.00 para 149.00
+ml-67587628164d  # 2026-12-21 preço subiu de 79.99 para 89.99
+ml-a032511b1fc4  # 2026-12-21 preço subiu de 44.99 para 54.99
+ml-25bc3df3bf14  # 2026-12-21 preço subiu de 49.99 para 59.99
+ml-c60b5a9eeb94  # 2026-12-21 preço subiu de 19.00 para 23.99
+ml-54e71275497b  # 2026-12-21 preço subiu de 139.00 para 149.00
+ml-1402c8604682  # 2026-12-21 preço subiu de 10.99 para 15.50
