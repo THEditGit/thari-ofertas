@@ -214,3 +214,19 @@ ml-25bc3df3bf14  # 2026-12-21 preço subiu de 49.99 para 59.99
 ml-c60b5a9eeb94  # 2026-12-21 preço subiu de 19.00 para 23.99
 ml-54e71275497b  # 2026-12-21 preço subiu de 139.00 para 149.00
 ml-1402c8604682  # 2026-12-21 preço subiu de 10.99 para 15.50
+ml-496f5ac1827a  # 2026-12-22 preço subiu de 69.90 para 86.39
+ml-1a8964131b6d  # 2026-12-22 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-f1780dc761b2  # 2026-12-22 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-47788a913aaf  # 2026-12-22 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-4788d809962d  # 2026-12-22 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-9c496a881794  # 2026-12-22 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-25580b0b673c  # 2026-12-22 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-c009f3b2ff72  # 2026-12-22 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-b7e2888368d2  # 2026-12-22 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-9aba68e0f4e4  # 2026-12-22 preço subiu de 42.89 para 59.99
+ml-e70222e8810f  # 2026-12-22 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-bb579f2b633d  # 2026-12-22 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-890c730e42e4  # 2026-12-22 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-0532c72eb18d  # 2026-12-22 passou de 7 dias (Mercado Livre não é conferido na nuvem)
+ml-fcbc49f72206  # 2026-12-22 preço subiu de 26.98 para 29.99
+ml-d4368dc10efe  # 2026-12-22 preço subiu de 42.89 para 59.99
