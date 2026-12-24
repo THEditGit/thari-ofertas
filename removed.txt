@@ -242,3 +242,4 @@ ml-c319903e5cb3  # 2026-12-23 passou de 7 dias (Mercado Livre não é conferido 
 ml-e86e51972ec6  # 2026-12-23 passou de 7 dias (Mercado Livre não é conferido na nuvem)
 ml-751fa0c85cf6  # 2026-12-23 passou de 7 dias (Mercado Livre não é conferido na nuvem)
 ml-d6352b4384e3  # 2026-12-23 preço subiu de 36.90 para 45.90
+ml-4bdb3d36c167  # 2026-12-24 preço subiu de 26.99 para 29.99
