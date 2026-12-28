@@ -244,3 +244,5 @@ ml-751fa0c85cf6  # 2026-12-23 passou de 7 dias (Mercado Livre não é conferido 
 ml-d6352b4384e3  # 2026-12-23 preço subiu de 36.90 para 45.90
 ml-4bdb3d36c167  # 2026-12-24 preço subiu de 26.99 para 29.99
 ml-3a905ec5ef4d  # 2026-12-26 preço subiu de 23.69 para 36.59
+ml-2b1d4f200a2a  # 2026-12-28 saiu da Shopee
+ml-502cb575317a  # 2026-12-28 preço subiu de 32.10 para 34.90
