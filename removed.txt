@@ -247,3 +247,6 @@ ml-3a905ec5ef4d  # 2026-12-26 preço subiu de 23.69 para 36.59
 ml-2b1d4f200a2a  # 2026-12-28 saiu da Shopee
 ml-502cb575317a  # 2026-12-28 preço subiu de 32.10 para 34.90
 ml-e78d1382c60b  # 2026-12-29 preço subiu de 18.90 para 21.90
+ml-8c6486d3c471  # 2026-12-30 preço subiu de 20.90 para 27.90
+ml-155ea67e0168  # 2026-12-30 preço subiu de 20.90 para 24.90
+ml-da85c6f775c4  # 2026-12-30 preço subiu de 20.90 para 27.90
