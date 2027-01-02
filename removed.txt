@@ -260,3 +260,4 @@ ml-4e70cbb9486f  # 2027-01-01 preço subiu de 49.90 para 57.99
 ml-400942de33bd  # 2027-01-01 preço subiu de 84.95 para 169.90
 ml-b51942dbfe78  # 2027-01-01 preço subiu de 113.40 para 119.99
 ml-5d4576dc53fc  # 2027-01-01 preço subiu de 17.79 para 79.99
+ml-fadffaac8b2a  # 2027-01-02 preço subiu de 55.30 para 59.00
